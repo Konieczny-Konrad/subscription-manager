@@ -1,0 +1,100 @@
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 1.2rem;
+  text-align: center;
+}
+
+.card h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.price {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #646cff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th, td {
+  padding: 0.85rem;
+  border-bottom: 1px solid #333;
+}
+
+th {
+  color: #aaa;
+  font-weight: 600;
+}
+
+.error {
+  color: #ff6b6b;
+}
+
+.sub-form {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.3fr 1.5fr auto;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+}
+
+.sub-form input,
+.sub-form select {
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #1e1e1e;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.btn-add {
+  padding: 0.6rem 1.2rem;
+  background: #646cff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-add:hover {
+  background: #535bf2;
+}
+
+.btn-delete {
+  padding: 0.35rem 0.7rem;
+  background: transparent;
+  color: #ff6b6b;
+  border: 1px solid #ff6b6b;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.btn-delete:hover {
+  background: #ff6b6b;
+  color: #fff;
+}
